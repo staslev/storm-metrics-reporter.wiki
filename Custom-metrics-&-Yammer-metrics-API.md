@@ -2,7 +2,7 @@ You can also report custom metrics with storm-metrics-reporter, i.e., metrics th
 
 Storm 0.9 introduced a custom metric reporting API, which can be used just for that. storm-metrics-reporter leverages this feature to allow users to use the good old Yammer metrics API in a transparent manner. In other words, users report to Yammer metric API and these metrics are then transported by storm-metric-reporter using Storm's metric infrastructure.
 
-To utilize storm-mertics-reporter's Yammer API feature, one will need to do the following in your bolt's `prepare` method:
+To utilize storm-mertics-reporter's Yammer API feature, one will need to do the following in his bolt's `prepare` method:
 
 ```java
 @Override
