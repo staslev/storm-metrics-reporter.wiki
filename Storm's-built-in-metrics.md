@@ -1,5 +1,3 @@
-Reporting Storm's built-in metrics
-----------------------------------
 To report Storm's built-in metrics using the storm-metrics-reporter, you'll need to configure your topology as follows:
 
 1.  Specify `MetricReporter` as the metric consumer.
