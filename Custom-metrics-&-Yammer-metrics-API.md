@@ -25,4 +25,4 @@ Counter counter = stormYammerMetricsAdapter.createCounter(component, methodName)
 counter.inc();
 ```
 
-Metrics reported using `StormYammerMetricsAdapter` will make their way to the metric consumer bolt just as the built-in metrics. Using this feature along a Graphite metric sender (see [Storm's-built-in-metrics](https://github.com/staslev/storm-metrics-reporter/wiki/Storm's-built-in-metrics)), you can have an end to end metrics flow from Strom to Graphite, with Yammer API metrics.
+Metrics reported using `StormYammerMetricsAdapter` will make their way to the metric consumer bolt just as the built-in metrics. Using this feature along with a Graphite metric sender (see [Storm's-built-in-metrics](https://github.com/staslev/storm-metrics-reporter/wiki/Storm's-built-in-metrics)), you can have an end to end metrics flow from Strom to Graphite, with Yammer API metrics.
