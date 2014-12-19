@@ -1,5 +1,3 @@
-Custom metrics & Yammer metrics API
-----------------------------------
 You can also report custom metrics with storm-metrics-reporter, i.e., metrics that are not built into Storm, and are not emitted by default.
 
 Storm 0.9 introduced a custom metric reporting API, which can be used just for that. storm-metrics-reporter leverages this feature to allow users to use the good old Yammer metrics API in a transparent manner. In other words, users report to Yammer metric API and these metrics are then transported by storm-metric-reporter using Storm's metric infrastructure.
