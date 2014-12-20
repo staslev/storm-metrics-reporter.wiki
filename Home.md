@@ -1,6 +1,6 @@
 What is storm-metrics-reporter?
 ------------------------------
-storm-metrics-reporter provides various functionalities facilitating metrics reporting from Storm.  
+storm-metrics-reporter provides a set of features facilitating metrics reporting from Storm.  
 
 It provides the following core features:
 * Sending built-in Storm metrics to Graphite (or whatever, basically)
