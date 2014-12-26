@@ -11,3 +11,5 @@ Its core features are:
   * Timer
   * Histogram
   * Meter
+
+![Overview](https://github.com/staslev/storm-metrics-reporter/blob/master/screenshots/storm_metrics_reporter.jpg)
