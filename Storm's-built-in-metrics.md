@@ -20,7 +20,7 @@ config.registerMetricsConsumer(MetricReporter.class,
                                1);
 ```
 
-The entire would look like so:
+The configuration block would look like so:
 ```java
 final Config config = new Config();
 config.put(MetricReporter.METRICS_HOST, YOUR_GRAPHITE_SERVER);
