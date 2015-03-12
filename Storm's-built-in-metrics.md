@@ -9,7 +9,7 @@ config.put(MetricReporter.METRICS_PORT, YOUR_GRAPHITE_PORT);
 Not let's configure the `MetricsConsumer` part:
 
 *  Specify `MetricReporter` as the metric consumer.
-*  Specify `YOUR_METRICS_REGEXP_STRING`, i.e. the metrics you want to report by providing an appropriate regular expression, (e.g., "(.*execute.*|.*latency.*|.*capacity.*)" to report metrics with the words "execute", "latency" or "capacity" in their name).
+*  Specify `YOUR_METRICS_REGEXP_STRING`, i.e. the metrics you want to report by providing an appropriate regular expression, (e.g., `(.*execute.*|.*latency.*|.*capacity.*)` to report metrics with the words "execute", "latency" or "capacity" in their name).
 *  Specify your `StormMetricProcessor` implementation, in the example we're using the provided `SimpleGraphiteStormMetricProcessor` class.
 
 
