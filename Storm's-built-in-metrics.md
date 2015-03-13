@@ -6,12 +6,12 @@ final Config config = new Config();
 config.put(MetricReporter.METRICS_HOST, YOUR_GRAPHITE_SERVER);
 config.put(MetricReporter.METRICS_PORT, YOUR_GRAPHITE_PORT);
 ```
+
 Not let's configure the `MetricsConsumer` part:
 
 *  Specify `MetricReporter` as the metric consumer.
 *  Specify `YOUR_METRICS_REGEXP_STRING`, i.e. the metrics you want to report by providing an appropriate regular expression, (e.g., `(.*execute.*|.*latency.*|.*capacity.*)` to report metrics with the words "execute", "latency" or "capacity" in their name).
 *  Specify your `StormMetricProcessor` implementation, in the example we're using the provided `SimpleGraphiteStormMetricProcessor` class.
-
 
 ```java
 config.registerMetricsConsumer(MetricReporter.class,
@@ -33,6 +33,10 @@ config.registerMetricsConsumer(MetricReporter.class,
 // submit your topology
 ```  
 
+You can also set the reporting interval like so:
+```java
+config.put(SimpleGraphiteStormMetricProcessor.REPORT_PERIOD_IN_SEC, 30);
+```
 Some non-artistic screenshots:
 
 ![Graphite metric hierarchy](https://raw.githubusercontent.com/staslev/storm-metrics-reporter/master/screenshots/graphite-metrics-hierarchy.png "Graphite metric hierarchy")
