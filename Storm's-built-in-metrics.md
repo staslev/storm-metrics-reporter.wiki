@@ -33,10 +33,11 @@ config.registerMetricsConsumer(MetricReporter.class,
 // submit your topology
 ```  
 
-You can also set the reporting interval like so:
+You can also set the Graphite reporting interval, if you don't, a default value of `30` seconds will be used.
 ```java
-config.put(SimpleGraphiteStormMetricProcessor.REPORT_PERIOD_IN_SEC, 30);
+config.put(SimpleGraphiteStormMetricProcessor.REPORT_PERIOD_IN_SEC, YOUR_REPORTING_INTERVAL);
 ```
+
 Some non-artistic screenshots:
 
 ![Graphite metric hierarchy](https://raw.githubusercontent.com/staslev/storm-metrics-reporter/master/screenshots/graphite-metrics-hierarchy.png "Graphite metric hierarchy")
