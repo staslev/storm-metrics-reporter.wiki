@@ -3,8 +3,8 @@ To report Storm's built-in metrics using the storm-metrics-reporter, you'll need
 *  Specify `YOUR_GRAPHITE_SERVER` and `YOUR_GRAPHITE_PORT` values. 
 ```java
 final Config config = new Config();
-config.put(MetricReporter.METRICS_HOST, YOUR_GRAPHITE_SERVER);
-config.put(MetricReporter.METRICS_PORT, YOUR_GRAPHITE_PORT);
+config.put(SimpleGraphiteStormMetricProcessor.GRAPHITE_HOST, YOUR_GRAPHITE_SERVER);
+config.put(SimpleGraphiteStormMetricProcessor.GRAPHITE_PORT, YOUR_GRAPHITE_PORT);
 ```
 
 Not let's configure the `MetricsConsumer` part:
@@ -23,8 +23,8 @@ config.registerMetricsConsumer(MetricReporter.class,
 The configuration block would look like so:
 ```java
 final Config config = new Config();
-config.put(MetricReporter.METRICS_HOST, YOUR_GRAPHITE_SERVER);
-config.put(MetricReporter.METRICS_PORT, YOUR_GRAPHITE_PORT);
+config.put(SimpleGraphiteStormMetricProcessor.GRAPHITE_HOST, YOUR_GRAPHITE_SERVER);
+config.put(SimpleGraphiteStormMetricProcessor.GRAPHITE_PORT, YOUR_GRAPHITE_PORT);
 config.registerMetricsConsumer(MetricReporter.class,
                                new MetricReporterConfig(YOUR_METRICS_REGEXP_STRING,
                                                         SimpleGraphiteStormMetricProcessor.class.getCanonicalName()),
